@@ -1,0 +1,62 @@
+{
+  "packageId": "in.txdx.drpranadeepreddy",
+  "host": "drpranadeepreddy.txdx.in",
+  "name": "Dr Pranadeep Reddy — Surgical Portfolio",
+  "launcherName": "DrPranadeep",
+  "display": "standalone",
+  "themeColor": "#161618",
+  "themeColorDark": "#141417",
+  "navigationColor": "#161618",
+  "navigationColorDark": "#141417",
+  "navigationDividerColor": "#27272a",
+  "navigationDividerColorDark": "#27272a",
+  "backgroundColor": "#f6f6f4",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://drpranadeepreddy.txdx.in/pwa-512x512.png",
+  "maskableIconUrl": "https://drpranadeepreddy.txdx.in/pwa-maskable-512x512.png",
+  "monochromeIconUrl": "",
+  "splashScreenFadeOutDuration": 300,
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Surgical Case Log",
+      "shortName": "Case Log",
+      "url": "/#caselog",
+      "chosenIconUrl": "https://drpranadeepreddy.txdx.in/pwa-192x192.png"
+    },
+    {
+      "name": "Featured Cases",
+      "shortName": "Milestones",
+      "url": "/#milestones",
+      "chosenIconUrl": "https://drpranadeepreddy.txdx.in/pwa-192x192.png"
+    },
+    {
+      "name": "Newtons HMS & AI",
+      "shortName": "Newtons HMS",
+      "url": "/#ecosystem",
+      "chosenIconUrl": "https://drpranadeepreddy.txdx.in/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://drpranadeepreddy.txdx.in/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://drpranadeepreddy.txdx.in/",
+  "minSdkVersion": 21,
+  "orientation": "default",
+  "fingerprints": [
+    {
+      "name": "android-release",
+      "value": "18:8F:C2:C9:A2:8B:D3:3F:4C:2D:64:5B:2E:E3:66:06:F8:BE:1E:41:8C:CF:D0:E0:EE:29:1D:93:01:DA:E3:58"
+    }
+  ],
+  "additionalTrustedOrigins": [
+    "https://newtons.in",
+    "https://hms.newtons.in",
+    "https://hospital.newtons.in"
+  ]
+}
